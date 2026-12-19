@@ -1,0 +1,25 @@
+{
+  "name": "llm-cost-lens",
+  "displayName": "LLM Token & API Cost Lens",
+  "description": "Live token count and estimated API cost (GPT-4o, Claude, DeepSeek, Gemini) in your VS Code status bar for prompts, JSON, and code selections.",
+  "version": "1.0.0",
+  "publisher": "soldevtools",
+  "license": "MIT",
+  "engines": { "vscode": "^1.85.0" },
+  "categories": ["Other", "Programming Languages"],
+  "keywords": ["llm", "openai", "claude", "deepseek", "tokens", "cost", "prompt", "ai"],
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/tlf2232003-lgtm/vscode-llm-cost-lens"
+  },
+  "activationEvents": ["onStartupFinished"],
+  "main": "./extension.js",
+  "contributes": {
+    "commands": [
+      {
+        "command": "llmCostLens.showBreakdown",
+        "title": "LLM Cost Lens: Show Full Model Cost Breakdown"
+      }
+    ]
+  }
+}
